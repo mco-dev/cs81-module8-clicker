@@ -3,5 +3,16 @@
     <title>cs81-module8-clicker</title>
 </head>
 <body>
-    <p></p>
+    <p id="pOut">HTML Inner Text</p>
+    <div id="divOutput">DIV</div>
+    <script>
+        let pOut = document.getElementById("pOut");
+        pOut.innerText = "HTML id = pOut";
+        let divOut = document.getElementsByTagName("div");
+        pOut.innerHTML += '<br>';
+        divOut[0].innerText = divOut;
+        console.log(divOut);
+    </script>
+    <script src="script.js" defer></script><br>
+    <button id="aButton">Click Me!</button>
 </body>
